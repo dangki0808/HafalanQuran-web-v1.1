@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hafalan Qur'an</title>
+<meta name="description" content="Aplikasi latihan menghafal Al-Qur'an untuk pemula, bergaya permainan. Pengguna memilih surat atau juz, lalu menghafal ayat lewat lima tahap: kenali, menghilang, puzzle kata, isi kata yang hilang, dan huruf awal, ditambah latihan sambung ayat dan murajaah terjadwal. Tampilan hijau tua dengan huruf Arab Utsmani dan terjemahan bahasa Indonesia.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Hafalan Qur'an">
+<meta name="theme-color" content="#0b211c">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <button id="backBtn" class="icon" aria-label="Kembali">‹</button>
+  <h1 id="title">Petualangan Hafalan</h1>
+  <div id="stats"><span id="streak" title="Hari berturut-turut">🔥 0</span><span id="xp" title="Bintang">⭐ 0</span></div>
+</header>
+<main id="view"></main>
+<nav id="tabs">
+  <button data-tab="home" class="on"><b>🏠</b>Beranda</button>
+  <button data-tab="surah"><b>📖</b>Surat</button>
+  <button data-tab="juz"><b>🗂️</b>Juz</button>
+  <button data-tab="review"><b>🔁</b>Murajaah</button>
+  <button data-tab="info"><b>ℹ️</b>Info</button>
+</nav>
+<div id="toast"></div>
+<script src="data/quran.js"></script>
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) navigator.serviceWorker.register('sw.js').catch(function () {});
+</script>
+</body>
+</html>
